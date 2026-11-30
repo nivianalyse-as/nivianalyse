@@ -24,7 +24,7 @@ const ExpertsSection = ({ subtitle }: ExpertsSectionProps) => {
           />
         </div>
 
-        <div className="grid sm:grid-cols-2 auto-rows-fr items-stretch gap-y-8 gap-x-5 lg:gap-x-10 max-w-4xl mx-auto">
+        <div className="grid lg:grid-cols-3 auto-rows-fr items-stretch gap-y-8 gap-x-5 lg:gap-x-8 max-w-xl lg:max-w-6xl mx-auto">
           {experts.map((expert) => (
             <ExpertCard key={expert.name} expert={expert} />
           ))}

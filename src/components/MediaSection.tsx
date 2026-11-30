@@ -3,10 +3,10 @@ import { ArrowRight } from "lucide-react";
 import SectionHeader from "@/components/SectionHeader";
 import MediaCard from "@/components/MediaCard";
 import { getFeaturedMedia } from "@/data/media";
-import visualBreakImage from "@/assets/nivi-havard-bente.webp";
-import visualBreak640 from "@/assets/nivi-havard-bente-640.webp";
-import visualBreak960 from "@/assets/nivi-havard-bente-960.webp";
-import visualBreak1280 from "@/assets/nivi-havard-bente-1280.webp";
+import visualBreakImage from "@/assets/nivi-havard-geir.webp";
+import visualBreak640 from "@/assets/nivi-havard-geir-640.webp";
+import visualBreak960 from "@/assets/nivi-havard-geir-960.webp";
+import visualBreak1280 from "@/assets/nivi-havard-geir-1280.webp";
 
 const MediaSection = () => {
   const featuredMedia = getFeaturedMedia();
@@ -46,7 +46,7 @@ const MediaSection = () => {
             src={visualBreak960}
             srcSet={`${visualBreak640} 640w, ${visualBreak960} 960w, ${visualBreak1280} 1280w`}
             sizes="(max-width: 767px) 92vw, 1152px"
-            alt="Håvard Moe og Bente Rudrud Herdlevær i samtale – NIVI Analyse"
+            alt="Håvard Moe og Geir Vinsand – NIVI Analyse. Foto: Anne Merete Rødem"
             width={800}
             height={533}
             className="w-full h-auto object-contain"
@@ -54,6 +54,7 @@ const MediaSection = () => {
             decoding="async"
           />
         </div>
+        <p className="mt-2 text-right text-xs text-muted-foreground">Foto: Anne Merete Rødem</p>
       </div>
     </section>
   );

@@ -1,6 +1,5 @@
 import geirImage from "@/assets/geir-vinsand.jpg";
 import havardImage from "@/assets/havard-moe.jpg";
-import benteImage from "@/assets/bente-rudrud-herdlevar.jpg";
 import rogerImage from "@/assets/roger-antonsen.jpg";
 
 export interface ExpertCV {
@@ -88,38 +87,6 @@ export const experts: Expert[] = [
     cvPdf: "/cv/geir-vinsand-cv.pdf",
     phone: "+47 975 25 751",
     email: "gv@nivianalyse.no",
-  },
-  {
-    id: "bente-herdlevaer",
-    name: "Bente Rudrud Herdlevær",
-    title: "Seniorrådgiver",
-    image: benteImage,
-    expertise: [
-      "Ledelse",
-      "Omstilling",
-      "Plan og strategi",
-      "Sikkerhet og beredskap",
-    ],
-    description:
-      "Seniorrådgiver innen kommunal styring og utvikling, herunder organisasjon og økonomi. Har bred erfaring fra omstillingsprosesser med og uten ROBEK, organisasjonsutvikling, interkommunalt samarbeid, planprosesser og strategisk utvikling.",
-    cv: {
-      intro:
-        "Bente Rudrud Herdlevær har over 25 års toppledererfaring fra offentlig sektor, hvorav de siste 13 årene i kommunal sektor. Hun har vært kommunedirektør og assisterende kommunedirektør i både små og store kommuner, og har i tillegg arbeidet som seniorrådgiver i KS Konsulent.",
-      keyExperience: [
-        "Kommunedirektør i Nesbyen, kommunaldirektør i Bærum og kommunedirektør i Hurdal",
-        "Ledet strategisk og operativ omstilling av ROBEK-kommune, med forpliktende plan i samspill med KS og statsforvalter",
-        "Inngående kjennskap til inntektssystemet, KOSTRA-analyser og kommunekompassevalueringer",
-        "Prosjektleder for omstillingsprosjekter i blant annet Bodø, Trysil, Rødøy, Østre Toten, Drangedal og Balsfjord",
-        "Evaluering og utvikling av interkommunale samarbeid og eierstyring i Hallingdal, Fosen og Gjøvikregionen",
-        "Strategisk krise- og beredskapsledelse gjennom større hendelser",
-        "Ledet arbeid med planprosesser, samfunnsutvikling, innovasjon og digitalisering",
-      ],
-      education:
-        "Handelsøkonom, Handelshøyskolen BI. Master of Management (BI) og masterprogram i innovasjonsledelse, Høgskolen i Lillehammer",
-    },
-    cvPdf: "/docs/CV_Bente_Rudrud_Herdlevar.pdf",
-    phone: "+47 95 75 51 01",
-    email: "brh@nivianalyse.no",
   },
   {
     id: "roger-antonsen",

@@ -1,4 +1,4 @@
-import visualBreakImage from "@/assets/nivi-havard-bente.webp";
+import visualBreakImage from "@/assets/nivi-havard-geir.webp";
 
 const VisualBreakSection = () => {
   return (
@@ -7,7 +7,7 @@ const VisualBreakSection = () => {
         <div className="rounded-2xl overflow-hidden shadow-xs">
           <img
             src={visualBreakImage}
-            alt="Håvard Moe og Bente Rudrud Herdlevær i samtale – NIVI Analyse"
+            alt="Håvard Moe og Geir Vinsand – NIVI Analyse. Foto: Anne Merete Rødem"
             width={1920}
             height={1280}
             className="w-full h-auto object-contain"
