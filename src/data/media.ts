@@ -10,6 +10,20 @@ import { MediaEntry } from "@/types/media";
 
 export const mediaEntries: MediaEntry[] = [
   {
+    id: 35,
+    title: "Store økonomiske forskjeller mellom norske kommuner: Geir Vinsand i NRKs Lørdagsrevyen",
+    slug: "nrk-geir-vinsand-okonomiske-forskjeller-kommuner",
+    type: "video",
+    source: "NRK – Lørdagsrevyen",
+    date: "2026-12-12T19:00:00",
+    excerpt: "De økonomiske forskjellene i kommune-Norge er enorme. Mens enkelte kommuner ikke har råd til å opprettholde tjenestetilbudet, vedlikeholde byggene eller ha vann i svømmebassengene, så serverer andre varmmat på skolen, har fantastiske formålsbygg og utvikler stadig mer av tjenestene. Lørdagsrevyen løftet denne problemstillingen lørdag 12. desember og partner Geir Vinsand uttalte seg om de stadig økende ulikhetene i norske kommuner.",
+    keyPoints: [],
+    externalUrl: "https://tv.nrk.no/serie/dagsrevyen/sesong/202612/episode/NNFA19121226",
+    externalLabel: "Se innslaget hos NRK",
+    featured: false,
+    tags: ["nrk", "lørdagsrevyen", "geir vinsand", "kommuneøkonomi"]
+  },
+  {
     id: 34,
     title: "Konsulent la fram 27 arbeidspakker: Foreslår avspasering i stedet for overtid",
     slug: "ringerikes-blad-hole-27-arbeidspakker",

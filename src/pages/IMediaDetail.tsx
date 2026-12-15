@@ -125,7 +125,7 @@ const IMediaDetail = () => {
                 <Button size="lg" asChild>
                   <a href={entry.externalUrl} target="_blank" rel="noopener noreferrer">
                     <ExternalLink className="w-4 h-4 mr-2" />
-                    Les originalen
+                    {entry.externalLabel ?? "Les originalen"}
                   </a>
                 </Button>
               )}

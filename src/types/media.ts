@@ -14,6 +14,7 @@ export interface MediaEntry {
   shortSummary?: string; // Kort oppsummert-boks (faller tilbake til excerpt)
   keyPoints: string[];
   externalUrl?: string;
+  externalLabel?: string; // Egen knappetekst for externalUrl (standard: «Les originalen»)
   pdfUrl?: string;
   embedUrl?: string;
   featured: boolean;
