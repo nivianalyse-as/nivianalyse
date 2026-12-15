@@ -18,6 +18,7 @@ export const mediaEntries: MediaEntry[] = [
     date: "2026-12-12T19:00:00",
     excerpt: "De økonomiske forskjellene i kommune-Norge er enorme. Mens enkelte kommuner ikke har råd til å opprettholde tjenestetilbudet, vedlikeholde byggene eller ha vann i svømmebassengene, så serverer andre varmmat på skolen, har fantastiske formålsbygg og utvikler stadig mer av tjenestene. Lørdagsrevyen løftet denne problemstillingen lørdag 12. desember og partner Geir Vinsand uttalte seg om de stadig økende ulikhetene i norske kommuner.",
     keyPoints: [],
+    shortSummary: "Partner Geir Vinsand i NIVI Analyse deltok i NRKs Lørdagsrevyen 12. desember 2026, der temaet var de store økonomiske forskjellene mellom norske kommuner og hvordan ulik økonomisk handlefrihet påvirker kommunenes tjenestetilbud.",
     externalUrl: "https://tv.nrk.no/serie/dagsrevyen/sesong/202612/episode/NNFA19121226",
     externalLabel: "Se innslaget hos NRK",
     featured: false,
