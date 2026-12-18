@@ -24,10 +24,10 @@ describe("NRK Lørdagsrevyen broadcast date", () => {
 });
 
 describe("Juristen publication date", () => {
-  it("uses the original publication date and sorts first, without a PDF", () => {
+  it("uses the original publication date and sorts first, with the original PDF attachment", () => {
     const entry = getMediaBySlug("nivi-analyse-juristhyl-kommune-norge");
     expect(entry?.date).toBe("2026-12-18T09:22:00");
-    expect(entry?.pdfUrl).toBeUndefined();
+    expect(entry?.pdfUrl).toBe("/docs/Juristen_4-26_side_32-35.pdf");
     const sorted = [...mediaEntries].sort((a, b) => new Date(b.date ?? "").getTime() - new Date(a.date ?? "").getTime());
     expect(sorted[0]?.slug).toBe("nivi-analyse-juristhyl-kommune-norge");
   });

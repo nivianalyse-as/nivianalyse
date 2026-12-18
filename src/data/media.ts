@@ -27,6 +27,7 @@ export const mediaEntries: MediaEntry[] = [
     ],
     shortSummary: "Geir Vinsand i NIVI Analyse etterlyser grunnleggende reformer i norsk lokalforvaltning og sivil beredskap. I et intervju med Juristen peker han på utfordringer knyttet til kommunestruktur, rettssikkerhet, kompetanse og beredskap, og oppfordrer juriststanden til å engasjere seg sterkere.",
     externalUrl: "https://juristen.no/nyheter/2026/12/etterlyser-et-juristhyl-om-krise-i-beredskap-og-lokalforvaltning-i-kommune-norge",
+    pdfUrl: "/docs/Juristen_4-26_side_32-35.pdf",
     featured: false,
     tags: ["juristen", "geir vinsand", "beredskap", "rettssikkerhet", "kommunestruktur"]
   },
