@@ -94,7 +94,7 @@ const IMediaDetail = () => {
             {entry.keyPoints.length > 0 && (
               <div className="bg-secondary/30 border border-border/50 rounded-[18px] p-6 md:p-8 mb-8">
                 <h2 className="text-lg font-semibold text-foreground mb-4">
-                  Nøkkelpunkter
+                  {entry.keyPointsHeading ?? "Nøkkelpunkter"}
                 </h2>
                 <ul className="space-y-3">
                   {entry.keyPoints.map((point, index) => (

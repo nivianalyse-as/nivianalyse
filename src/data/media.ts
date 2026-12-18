@@ -10,6 +10,27 @@ import { MediaEntry } from "@/types/media";
 
 export const mediaEntries: MediaEntry[] = [
   {
+    id: 36,
+    title: "NIVI Analyse etterlyser et «juristhyl» om krisen i Kommune-Norge",
+    slug: "nivi-analyse-juristhyl-kommune-norge",
+    type: "article",
+    source: "Juristen",
+    date: "2026-12-18T09:22:00",
+    excerpt: "I et omfattende intervju med fagbladet Juristen retter Geir Vinsand i NIVI Analyse et kritisk søkelys mot tilstanden i norsk lokalforvaltning og sivil beredskap. Han mener at dagens kommunestruktur og organisering av offentlig sektor ikke lenger er tilpasset de oppgavene og utfordringene kommunene står overfor. Stadig flere lovpålagte oppgaver, kombinert med manglende kapasitet og kompetanse, utfordrer både innbyggernes rettssikkerhet og samfunnets beredskap. Vinsand er særlig bekymret for kommuner som befinner seg i det han omtaler som et «juridisk utenforskap». Han etterlyser et sterkere engasjement fra juriststanden og grunnleggende reformer i organiseringen av offentlig sektor.",
+    keyPointsHeading: "I intervjuet trekker Vinsand særlig frem fem utfordringer og reformbehov",
+    keyPoints: [
+      "En generalistkommunemodell under press – store forskjeller i kommunenes forutsetninger for å ivareta det samme lovpålagte ansvaret.",
+      "En rettssikkerhetskrise – manglende lovoppfyllelse og utilstrekkelig juridisk og forvaltningsfaglig kompetanse.",
+      "En fragmentert beredskapsorganisering – uklare ansvarsforhold og manglende geografisk samordning mellom beredskapsetatene.",
+      "Behov for sterkere fagmiljøer – mer forpliktende regionalt samarbeid og en kommunestruktur tilpasset dagens oppgaver.",
+      "En nasjonal milliardsatsing på sivil beredskap – med styrking av kommunenes beredskapskapasitet, brann- og redningsvesen, tilfluktsrom og beredskapsplanlegging."
+    ],
+    shortSummary: "Geir Vinsand i NIVI Analyse etterlyser grunnleggende reformer i norsk lokalforvaltning og sivil beredskap. I et intervju med Juristen peker han på utfordringer knyttet til kommunestruktur, rettssikkerhet, kompetanse og beredskap, og oppfordrer juriststanden til å engasjere seg sterkere.",
+    externalUrl: "https://juristen.no/nyheter/2026/12/etterlyser-et-juristhyl-om-krise-i-beredskap-og-lokalforvaltning-i-kommune-norge",
+    featured: false,
+    tags: ["juristen", "geir vinsand", "beredskap", "rettssikkerhet", "kommunestruktur"]
+  },
+  {
     id: 35,
     title: "Store økonomiske forskjeller mellom norske kommuner: Geir Vinsand i NRKs Lørdagsrevyen",
     slug: "nrk-geir-vinsand-okonomiske-forskjeller-kommuner",

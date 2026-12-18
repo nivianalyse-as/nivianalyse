@@ -13,16 +13,17 @@ const baselinePaths = [...baseline.matchAll(/<loc>https:\/\/nivianalyse\.no([^<]
 describe("Automatic sitemap generation", () => {
   it("preserves all existing canonical URLs and includes the Hole media story", () => {
     const paths = collectSitemapPaths(routes);
-    expect(paths.length).toBe(200);
+    expect(paths.length).toBe(201);
     expect(paths).toContain("/i-media/ringerikes-blad-hole-27-arbeidspakker");
     expect(paths).toContain("/i-media/nrk-geir-vinsand-okonomiske-forskjeller-kommuner");
+    expect(paths).toContain("/i-media/nivi-analyse-juristhyl-kommune-norge");
     expect(paths).toEqual([...baselinePaths].sort());
   });
   it("automatically includes a new media story without editing routes or XML", () => {
     const paths = collectSitemapPaths(routes, { ...siteContent, media: [...siteContent.media, { slug: "ny-publisert-medieomtale" }] });
     expect(paths).toContain("/i-media/ny-publisert-medieomtale");
     expect(paths).not.toContain("/inspirasjon/ny-publisert-medieomtale");
-    expect(paths.length).toBe(201);
+    expect(paths.length).toBe(202);
   });
   it("automatically includes new articles and reports with their year archive", () => {
     const paths = collectSitemapPaths(routes, {
@@ -40,7 +41,7 @@ describe("Automatic sitemap generation", () => {
       { slug: "upublisert", published: false }, { slug: "utkast", draft: true },
       { slug: "skjult", noindex: true }, { slug: "venter", status: "draft" },
     ] });
-    expect(paths.length).toBe(200);
+    expect(paths.length).toBe(201);
     expect(paths).not.toContain("/takk");
     expect(paths.some((path) => /^\/(rapport|rapportarkiv)\//.test(path))).toBe(false);
   });
@@ -49,7 +50,7 @@ describe("Automatic sitemap generation", () => {
     expect(paths).toContain("/ny-side");
   });
   it("deduplicates records and rejects invalid slugs", () => {
-    expect(collectSitemapPaths(routes, { ...siteContent, media: [...siteContent.media, ...siteContent.media] }).length).toBe(200);
+    expect(collectSitemapPaths(routes, { ...siteContent, media: [...siteContent.media, ...siteContent.media] }).length).toBe(201);
     expect(() => collectSitemapPaths(routes, { ...siteContent, media: [{ slug: "../../410.html" }] })).toThrow("Invalid sitemap slug");
   });
   it("fails rather than silently omitting an unsupported dynamic route", () => {
@@ -82,7 +83,7 @@ describe("Automatic sitemap generation", () => {
       if (typeof plugin.configResolved !== "function") throw new Error("Missing configResolved hook");
       await plugin.configResolved.call({} as never, config);
       const generated = readFileSync(join(dir, "public/sitemap.xml"), "utf8");
-      expect((generated.match(/<url>/g) ?? []).length).toBe(200);
+      expect((generated.match(/<url>/g) ?? []).length).toBe(201);
       expect(config.build.copyPublicDir).toBe(false);
       expect(config.environments?.["client"]?.build.copyPublicDir).toBe(false);
       const hook = plugin.buildApp;

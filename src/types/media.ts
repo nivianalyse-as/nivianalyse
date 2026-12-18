@@ -12,6 +12,7 @@ export interface MediaEntry {
   excerpt: string;
   introduction?: string; // Detaljside-innledning (faller tilbake til excerpt)
   shortSummary?: string; // Kort oppsummert-boks (faller tilbake til excerpt)
+  keyPointsHeading?: string; // Egen overskrift for nøkkelpunktene (standard: «Nøkkelpunkter»)
   keyPoints: string[];
   externalUrl?: string;
   externalLabel?: string; // Egen knappetekst for externalUrl (standard: «Les originalen»)
