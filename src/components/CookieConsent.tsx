@@ -5,20 +5,17 @@ import { Label } from "@/components/ui/label";
 import { X, Settings, Shield, BarChart3, Megaphone } from "lucide-react";
 import { Link } from "@/lib/router-compat";
 import {
+  initAnalyticsConsent,
+  saveConsentChoice,
+  watchConsentChanges,
+  type ConsentPreferences,
+} from "@/lib/analytics-consent";
+import {
   Dialog,
   DialogContent,
   DialogHeader,
   DialogTitle,
 } from "@/components/ui/dialog";
-
-const CONSENT_KEY = "nivi_consent_v1";
-
-interface ConsentPreferences {
-  necessary: boolean;
-  statistics: boolean;
-  marketing: boolean;
-  timestamp: number;
-}
 
 const defaultConsent: ConsentPreferences = {
   necessary: true,
@@ -33,41 +30,26 @@ const CookieConsent = () => {
   const [preferences, setPreferences] = useState<ConsentPreferences>(defaultConsent);
 
   useEffect(() => {
-    const storedConsent = localStorage.getItem(CONSENT_KEY);
-    if (storedConsent) {
-      try {
-        const parsed = JSON.parse(storedConsent) as ConsentPreferences;
-        setPreferences(parsed);
-        // Apply consent settings for analytics
-        applyConsentSettings(parsed);
-      } catch {
-        setIsVisible(true);
-      }
-    } else {
-      // Small delay for better UX
-      const timer = setTimeout(() => setIsVisible(true), 1000);
-      return () => clearTimeout(timer);
+    // Only a valid, unexpired stored answer counts; anything else means no consent.
+    const stored = initAnalyticsConsent();
+    const stopWatching = watchConsentChanges((consent) => {
+      setPreferences(consent ?? defaultConsent);
+    });
+    if (stored) {
+      setPreferences(stored);
+      return stopWatching;
     }
-    return undefined;
+    // Small delay for better UX
+    const timer = setTimeout(() => setIsVisible(true), 1000);
+    return () => {
+      clearTimeout(timer);
+      stopWatching();
+    };
   }, []);
 
-  const applyConsentSettings = (consent: ConsentPreferences) => {
-    // Gate analytics/marketing scripts based on consent
-    if (consent.statistics) {
-      // Enable analytics (GA, Hotjar, etc.)
-      console.log("Statistics cookies enabled");
-    }
-    if (consent.marketing) {
-      // Enable marketing scripts
-      console.log("Marketing cookies enabled");
-    }
-  };
-
   const saveConsent = useCallback((consent: ConsentPreferences) => {
-    const consentWithTimestamp = { ...consent, timestamp: Date.now() };
-    localStorage.setItem(CONSENT_KEY, JSON.stringify(consentWithTimestamp));
+    const consentWithTimestamp = saveConsentChoice(consent);
     setPreferences(consentWithTimestamp);
-    applyConsentSettings(consentWithTimestamp);
     setIsVisible(false);
     setShowSettings(false);
   }, []);

@@ -139,27 +139,6 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
   document.head.appendChild(l);
 })();`,
       },
-      {
-        children: `(function(){
-  var loaded = false;
-  function load(){
-    if (loaded) return;
-    loaded = true;
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    window.gtag = gtag;
-    gtag('js', new Date());
-    gtag('config', 'G-RLRQ8X3374');
-    var s = document.createElement('script');
-    s.src = 'https://www.googletagmanager.com/gtag/js?id=G-RLRQ8X3374';
-    s.async = true;
-    document.head.appendChild(s);
-  }
-  ['pointerdown','mousedown','keydown','touchstart','scroll','wheel','click'].forEach(function(e){
-    window.addEventListener(e, load, { once: true, passive: true });
-  });
-})();`,
-      },
       { type: "application/ld+json", children: organizationJsonLd },
       { type: "application/ld+json", children: websiteJsonLd },
     ],

@@ -1,4 +1,5 @@
 import { useState, useRef, useEffect } from "react";
+import { trackEvent } from "@/lib/analytics-consent";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
@@ -207,10 +208,8 @@ const ContactForm = () => {
         window.scrollTo({ top, behavior: "smooth" });
       }
 
-      // GA4 event (if installed)
-      if ((window as any).gtag) {
-        (window as any).gtag("event", "form_submit", { form_name: "kontakt" });
-      }
+      // GA4 event (sent only with statistics consent)
+      trackEvent("form_submit", { form_name: "kontakt" });
 
       window.history.replaceState(null, "", "#takk");
       setSubmitted(true);
